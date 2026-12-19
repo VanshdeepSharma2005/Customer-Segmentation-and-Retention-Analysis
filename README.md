@@ -47,4 +47,4 @@ To be filled in. Things I already know to check: the data covers one UK retailer
 ## Author
 
 Vanshdeep Sharma, ECE student at UIET, Panjab University (batch of 2027).
-GitHub: https://github.com/VanshdeepSharma2005
+<br> GitHub: https://github.com/VanshdeepSharma2005
